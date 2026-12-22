@@ -1,0 +1,13 @@
+# Property Taxes in New Bedford, MA: $4,338 a Year (1.21%)
+
+> The typical homeowner in New Bedford, MA pays $4,338 a year in property taxes, or 1.21% of the value of a typical home ($357,300). That is 39% more than the…
+
+## Highlights
+
+1. How much are property taxes in New Bedford? The median is $4,338 a year, or 1.21% of the home’s value.
+2. Are property taxes high in New Bedford? Owners pay 1.21% of home value, against 1.07% in Massachusetts and 0.94% nationwide.
+3. How much is property tax on a $300,000 house in New Bedford? About $3,642 a year, or $304 a month, at a rate of 1.21%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/new-bedford-ma](https://www.aptologia.com/us/property-tax/new-bedford-ma)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
