@@ -1,0 +1,13 @@
+# Property Taxes in McKinney, TX: $7,791 a Year (1.65%)
+
+> The typical homeowner in McKinney, TX pays $7,791 a year in property taxes, or 1.65% of the value of a typical home ($471,800). That is 150% more than the…
+
+## Highlights
+
+1. How much are property taxes in McKinney? The median is $7,791 a year, or 1.65% of the home’s value.
+2. Are property taxes high in McKinney? Owners pay 1.65% of home value, against 1.49% in Texas and 0.94% nationwide.
+3. How much is property tax on a $300,000 house in McKinney? About $4,954 a year, or $413 a month, at a rate of 1.65%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/mckinney-tx](https://www.aptologia.com/us/property-tax/mckinney-tx)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
